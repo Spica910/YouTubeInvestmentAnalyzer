@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">유튜브 투자 분석기</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">홈</string>
+    <string name="nav_portfolio">포트폴리오</string>
+    <string name="nav_market">시장</string>
+    <string name="nav_channels">채널</string>
+    <string name="nav_analysis">분석</string>
+    <string name="nav_settings">설정</string>
+    
+    <!-- Main Screen -->
+    <string name="main_title">유튜브 투자 분석기</string>
+    <string name="refresh">새로고침</string>
+    <string name="generate_report">리포트 생성</string>
+    <string name="add_channel">채널 추가</string>
+    <string name="search_hint">검색어를 입력하세요</string>
+    <string name="filter">필터</string>
+    
+    <!-- Home Screen -->
+    <string name="welcome">환영합니다!</string>
+    <string name="todays_summary">오늘의 요약</string>
+    <string name="market_overview">시장 개요</string>
+    <string name="trending_topics">인기 토픽</string>
+    <string name="recent_analyses">최근 분석</string>
+    
+    <!-- Daily Report -->
+    <string name="daily_report">일일 리포트</string>
+    <string name="weekly_report">주간 리포트</string>
+    <string name="monthly_report">월간 리포트</string>
+    <string name="generate">생성하기</string>
+    <string name="export">내보내기</string>
+    <string name="share">공유하기</string>
+    <string name="overall_sentiment">전체 감정: %s</string>
+    <string name="key_insights">주요 인사이트</string>
+    <string name="no_report">오늘의 리포트가 아직 생성되지 않았습니다.</string>
+    <string name="generating_report">리포트를 생성 중입니다...</string>
+    
+    <!-- Investment Signals -->
+    <string name="realtime_signals">실시간 투자 신호</string>
+    <string name="signal_history">신호 기록</string>
+    <string name="target_price">목표가: %s</string>
+    <string name="stop_loss">손절가: %s</string>
+    <string name="confidence">신뢰도: %.0f%%</string>
+    <string name="timeframe">기간: %s</string>
+    
+    <!-- Channels -->
+    <string name="active_channels">활성 채널</string>
+    <string name="tracked_channels">추적 중인 채널</string>
+    <string name="channel_count">%d개</string>
+    <string name="subscribers">구독자 %s명</string>
+    <string name="videos_count">동영상 %d개</string>
+    <string name="credibility_score">신뢰도: %.1f</string>
+    <string name="track_channel">채널 추적</string>
+    <string name="untrack_channel">추적 중지</string>
+    <string name="channel_details">채널 상세</string>
+    
+    <!-- Videos -->
+    <string name="recent_videos">최근 동영상</string>
+    <string name="analyzed_videos">분석된 동영상</string>
+    <string name="view_count">조회수 %s</string>
+    <string name="like_count">좋아요 %s</string>
+    <string name="comment_count">댓글 %s</string>
+    <string name="analyzed">분석완료</string>
+    <string name="pending_analysis">분석대기</string>
+    <string name="analyzing">분석 중...</string>
+    <string name="watch_on_youtube">유튜브에서 보기</string>
+    
+    <!-- Analysis -->
+    <string name="analysis_type">분석 유형</string>
+    <string name="analysis_summary">요약</string>
+    <string name="analysis_sentiment">감정 분석</string>
+    <string name="analysis_facts">팩트 체크</string>
+    <string name="analysis_insights">투자 인사이트</string>
+    <string name="analysis_risk">리스크 평가</string>
+    <string name="analysis_technical">기술적 분석</string>
+    <string name="analysis_fundamental">기본적 분석</string>
+    <string name="analysis_trends">시장 트렌드</string>
+    <string name="analysis_clickbait">클릭베이트 탐지</string>
+    <string name="analysis_credibility">신뢰도 검증</string>
+    
+    <!-- Portfolio -->
+    <string name="portfolio_overview">포트폴리오 개요</string>
+    <string name="total_value">총 자산</string>
+    <string name="daily_change">일일 변동</string>
+    <string name="total_profit">총 수익</string>
+    <string name="holdings">보유 자산</string>
+    <string name="add_asset">자산 추가</string>
+    <string name="asset_allocation">자산 배분</string>
+    <string name="performance_chart">성과 차트</string>
+    
+    <!-- Market -->
+    <string name="market_data">시장 데이터</string>
+    <string name="indices">지수</string>
+    <string name="stocks">주식</string>
+    <string name="crypto">암호화폐</string>
+    <string name="forex">외환</string>
+    <string name="commodities">원자재</string>
+    <string name="top_gainers">상승 종목</string>
+    <string name="top_losers">하락 종목</string>
+    <string name="most_active">거래량 상위</string>
+    
+    <!-- Categories -->
+    <string name="category_stock">주식</string>
+    <string name="category_realestate">부동산</string>
+    <string name="category_crypto">암호화폐</string>
+    <string name="category_etf">ETF</string>
+    <string name="category_bond">채권</string>
+    <string name="category_commodity">원자재</string>
+    <string name="category_forex">외환</string>
+    <string name="category_other">기타</string>
+    
+    <!-- Signals -->
+    <string name="signal_strong_buy">강력 매수</string>
+    <string name="signal_buy">매수</string>
+    <string name="signal_hold">보유</string>
+    <string name="signal_sell">매도</string>
+    <string name="signal_strong_sell">강력 매도</string>
+    <string name="signal_watch">관망</string>
+    
+    <!-- Sentiment -->
+    <string name="sentiment_very_bullish">매우 긍정적</string>
+    <string name="sentiment_bullish">긍정적</string>
+    <string name="sentiment_neutral">중립</string>
+    <string name="sentiment_bearish">부정적</string>
+    <string name="sentiment_very_bearish">매우 부정적</string>
+    
+    <!-- Risk Levels -->
+    <string name="risk_very_low">매우 낮음</string>
+    <string name="risk_low">낮음</string>
+    <string name="risk_moderate">보통</string>
+    <string name="risk_high">높음</string>
+    <string name="risk_very_high">매우 높음</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">설정</string>
+    <string name="general_settings">일반 설정</string>
+    <string name="notification_settings">알림 설정</string>
+    <string name="analysis_settings">분석 설정</string>
+    <string name="account_settings">계정 설정</string>
+    <string name="about">앱 정보</string>
+    
+    <!-- General Settings -->
+    <string name="language">언어</string>
+    <string name="theme">테마</string>
+    <string name="theme_light">라이트</string>
+    <string name="theme_dark">다크</string>
+    <string name="theme_system">시스템 설정 따름</string>
+    <string name="currency">통화</string>
+    
+    <!-- Notification Settings -->
+    <string name="notifications_enabled">알림 활성화</string>
+    <string name="daily_report_notification">일일 리포트 알림</string>
+    <string name="signal_notification">투자 신호 알림</string>
+    <string name="price_alert_notification">가격 알림</string>
+    <string name="notification_time">알림 시간</string>
+    
+    <!-- Analysis Settings -->
+    <string name="analysis_depth">분석 깊이</string>
+    <string name="depth_basic">기본</string>
+    <string name="depth_intermediate">중급</string>
+    <string name="depth_advanced">고급</string>
+    <string name="auto_analyze">자동 분석</string>
+    <string name="analysis_frequency">분석 빈도</string>
+    <string name="system_prompt">시스템 프롬프트</string>
+    <string name="edit_system_prompt">시스템 프롬프트 편집</string>
+    <string name="reset_system_prompt">기본값으로 재설정</string>
+    
+    <!-- API Settings -->
+    <string name="api_settings">API 설정</string>
+    <string name="youtube_api_key">YouTube API 키</string>
+    <string name="gemini_api_key">Gemini API 키</string>
+    <string name="api_key_hint">API 키를 입력하세요</string>
+    <string name="test_connection">연결 테스트</string>
+    
+    <!-- Actions -->
+    <string name="save">저장</string>
+    <string name="cancel">취소</string>
+    <string name="delete">삭제</string>
+    <string name="edit">편집</string>
+    <string name="add">추가</string>
+    <string name="remove">제거</string>
+    <string name="confirm">확인</string>
+    <string name="apply">적용</string>
+    <string name="reset">재설정</string>
+    <string name="retry">재시도</string>
+    <string name="close">닫기</string>
+    
+    <!-- Status Messages -->
+    <string name="loading">로딩 중...</string>
+    <string name="saved_successfully">저장되었습니다</string>
+    <string name="deleted_successfully">삭제되었습니다</string>
+    <string name="updated_successfully">업데이트되었습니다</string>
+    <string name="operation_failed">작업이 실패했습니다</string>
+    
+    <!-- Error Messages -->
+    <string name="error_loading">데이터를 불러오는 중 오류가 발생했습니다.</string>
+    <string name="error_network">네트워크 연결을 확인해주세요.</string>
+    <string name="error_analysis">분석 중 오류가 발생했습니다.</string>
+    <string name="error_api_key">올바른 API 키를 입력해주세요.</string>
+    <string name="error_no_data">데이터가 없습니다.</string>
+    <string name="error_permission">권한이 필요합니다.</string>
+    
+    <!-- Empty States -->
+    <string name="empty_channels">추적 중인 채널이 없습니다</string>
+    <string name="empty_videos">분석할 동영상이 없습니다</string>
+    <string name="empty_signals">투자 신호가 없습니다</string>
+    <string name="empty_portfolio">포트폴리오가 비어있습니다</string>
+    
+    <!-- Tooltips -->
+    <string name="tooltip_add_channel">YouTube 채널을 추가하여 투자 콘텐츠를 분석하세요</string>
+    <string name="tooltip_confidence">AI 분석의 신뢰도를 나타냅니다</string>
+    <string name="tooltip_risk_level">투자의 위험 수준을 나타냅니다</string>
+    
+    <!-- Dialog Messages -->
+    <string name="dialog_delete_channel">이 채널을 삭제하시겠습니까?</string>
+    <string name="dialog_clear_data">모든 데이터를 삭제하시겠습니까?</string>
+    <string name="dialog_logout">로그아웃 하시겠습니까?</string>
+    
+    <!-- Time -->
+    <string name="just_now">방금 전</string>
+    <string name="minutes_ago">%d분 전</string>
+    <string name="hours_ago">%d시간 전</string>
+    <string name="days_ago">%d일 전</string>
+    <string name="weeks_ago">%d주 전</string>
+    <string name="months_ago">%d개월 전</string>
+</resources>
